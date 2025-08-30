@@ -55,7 +55,7 @@
     "embla-carousel-react": "latest",
     "input-otp": "latest",
     "lucide-react": "^0.454.0",
-    "next": "15.2.4",
+    "next": "15.4.7",
     "next-themes": "latest",
     "openai": "^5.8.3",
     "posthog-js": "^1.257.0",
